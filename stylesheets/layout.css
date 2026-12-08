@@ -71,7 +71,7 @@ body {
     transform: scale(1.29) rotate(9deg);
 }
 .bolt-left:hover {
-    transform: scaleX(-1.29) rotate(9deg);
+    transform: scaleX(-1.29) scaleY(1.29) rotate(9deg);
 }
 
 .marquee {
@@ -199,4 +199,140 @@ body {
     100% {
         transform: translateX(0) translateY(0) rotate(0deg);
     }
+}
+
+.fangs {
+  display: flex;
+  overflow: hidden;
+  aspect-ratio: 1280 / 517;
+  background-color: #fae0be;
+}
+
+.fangs-left {
+  display: flex;
+  align-items: flex-end;
+  flex: 0 0 37.58%;
+  overflow: hidden;
+  background-color: #9d4508;
+}
+
+.fangs-hand {
+  display: block;
+  flex-shrink: 0;
+  width: 117.05%;
+  height: auto;
+}
+
+.fangs-right {
+  position: relative;
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+  background-color: #383838;
+}
+
+.jaws {
+  display: flex;
+  flex-direction: column;
+  width: 32.13%;
+  margin: 10.12% 0 0 33.5%;
+}
+
+.jaw-top {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.jaw-bottom {
+  display: block;
+  width: 77.72%;
+  height: auto;
+  margin: -2.65% 0 0 11.57%;
+}
+
+.lightning {
+  position: absolute;
+  height: auto;
+}
+
+.lightning-left {
+  transform: scaleX(-1);
+}
+
+.lightning-large { width: 14.56%; }
+.lightning-large.lightning-left { left: 12.4%; top: 3.17%; }
+.lightning-large.lightning-right { left: 73.05%; top: 3.59%; }
+
+.lightning-medium { width: 10.09%; }
+.lightning-medium.lightning-left { left: 21.53%; top: 17.51%; }
+.lightning-medium.lightning-right { left: 68.39%; top: 17.92%; }
+
+.lightning-small { width: 7.25%; }
+.lightning-small.lightning-left { left: 29.24%; top: 30.31%; }
+.lightning-small.lightning-right { left: 63.53%; top: 30.72%; }
+
+.fish-bowl {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 51.09%;
+  aspect-ratio: 654 / 1163.82;
+}
+
+.fish-sky {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 640 / 607;
+  background-color: #901726;
+}
+
+.fish {
+  position: absolute;
+  width: 51.03%;
+  height: auto;
+}
+
+.fish-one { left: 40.23%; top: 0.66%; }
+.fish-two { left: 6.41%; top: 9.96%; transform: rotate(-132.1deg) scaleY(-1); }
+.fish-three { left: 42.7%; top: 34%; transform: rotate(-41.92deg); }
+.fish-four { left: 0.93%; top: 52.62%; transform: rotate(89deg) scale(0.98, -1); }
+
+.guitar-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 654 / 525;
+  background-color: #9d4508;
+}
+
+.guitar {
+  position: absolute;
+  left: 7.46%;
+  top: 12.3%;
+  width: 85.32%;
+  height: auto;
+}
+
+.note {
+  position: absolute;
+  height: auto;
+}
+
+.note-clef { left: 17.36%; top: 13.7%; width: 19.57%; }
+.note-beam-top { left: 42.19%; top: 8.44%; width: 22.17%; }
+.note-beam-bottom { left: 29.9%; top: 56.7%; width: 26%; }
+.note-red { left: 62.2%; top: 17.1%; width: 17.58%; }
+
+.bowl {
+  position: absolute;
+  left: 11.94%;
+  top: 37.17%;
+  width: 69.71%;
+  height: auto;
+}
+
+@media (max-width: 476px) {
+  .fish-bowl {
+    width: 100%;
+  }
 }
