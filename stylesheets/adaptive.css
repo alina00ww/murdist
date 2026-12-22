@@ -1,0 +1,81 @@
+@media (max-width: 476px) {
+  .site-header {
+    align-items: center;
+  }
+
+  .site-title {
+    width: 100%;
+    padding: 0 18.9%;
+  }
+
+  .player,
+  .fangs {
+    flex-direction: column;
+    aspect-ratio: auto;
+  }
+
+  .player-left,
+  .player-right {
+    flex: none;
+    aspect-ratio: 475 / 379;
+  }
+
+  .player-right {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .paw {
+    width: 48.85%;
+    margin: 31% 0 0 41.3%;
+  }
+
+  .fangs-left {
+    flex: none;
+    aspect-ratio: 475 / 517;
+  }
+
+  .fangs-hand {
+    animation-name: up-down-mobile;
+  }
+
+  .fangs-right {
+    flex: none;
+    aspect-ratio: 475 / 303;
+  }
+
+  .bottom-left {
+    width: 100%;
+  }
+
+  .cat-vinyl {
+    overflow: hidden;
+  }
+
+  .cat-vinyl-frame {
+    border-width: 2.6vw;
+  }
+
+  .fish-bowl {
+    width: 100%;
+  }
+
+  .bottom-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .bottom-column {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .curtain {
+    border-width: 2.2vw;
+  }
+
+  .rock {
+    width: 100%;
+    border-width: 2.66vw;
+  }
+}
