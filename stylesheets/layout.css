@@ -128,6 +128,7 @@ body {
   box-sizing: border-box;
   border: 1.17vw solid #901726;
   background-color: #fae1c0;
+  background-clip: padding-box;
 }
 
 .player-toggle {
@@ -568,6 +569,7 @@ body {
   aspect-ratio: 640 / 957;
   border: 1.1vw solid #9d4508;
   background-color: #fae1c0;
+  background-clip: padding-box;
 }
 
 .curtain-image {
@@ -609,6 +611,7 @@ body {
   aspect-ratio: 626 / 661;
   border: 1.33vw solid #383838;
   background-color: #fae1c0;
+  background-clip: padding-box;
   overflow: hidden;
 }
 
@@ -655,7 +658,8 @@ body {
   flex-shrink: 0;
   width: 100%;
   aspect-ratio: 654 / 473;
-  background-color: #fae1c0;
+  /* beige stops 2px before the edges, so it can't show outside the red frame */
+  background: linear-gradient(#fae1c0, #fae1c0) center / calc(100% - 4px) calc(100% - 4px) no-repeat #901726;
 }
 
 .cat-vinyl-record {

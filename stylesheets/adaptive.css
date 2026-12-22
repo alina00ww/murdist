@@ -1,4 +1,8 @@
 @media (max-width: 476px) {
+  html {
+    background-color: #383838;
+  }
+
   .site-header {
     align-items: center;
   }
